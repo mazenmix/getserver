@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T05:52:16Z",
+  "updated_at": "2026-11-29T14:38:46Z",
   "last_deep_scan": "2026-11-29T05:52:16Z",
   "deep_scan_completed": true,
   "sources": {
@@ -13,11 +13,11 @@
     },
     "StbEmucodesStalkerPortal": {
       "status": "ok",
-      "found": 216
+      "found": 144
     },
     "satglobaltv": {
       "status": "ok",
-      "found": 768
+      "found": 140
     }
   },
   "items": [
