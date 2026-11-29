@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T18:34:39Z",
-  "last_deep_scan": "2026-11-22T01:14:13Z",
+  "updated_at": "2026-11-29T00:01:39Z",
+  "last_deep_scan": "2026-11-29T00:01:39Z",
   "deep_scan_completed": true,
   "sources": {
     "IPTVXtremeFlix": {
@@ -9,15 +9,15 @@
     },
     "AisosElho": {
       "status": "ok",
-      "posts": 109
+      "posts": 117
     },
     "StbEmucodesStalkerPortal": {
       "status": "ok",
-      "posts": 140
+      "posts": 1081
     },
     "satglobaltv": {
       "status": "ok",
-      "posts": 124
+      "posts": 926
     }
   },
   "items": [
