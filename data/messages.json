@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T00:01:39Z",
+  "updated_at": "2026-11-29T05:52:35Z",
   "last_deep_scan": "2026-11-29T00:01:39Z",
   "deep_scan_completed": true,
   "sources": {
@@ -9,18 +9,35 @@
     },
     "AisosElho": {
       "status": "ok",
-      "posts": 117
+      "posts": 109
     },
     "StbEmucodesStalkerPortal": {
       "status": "ok",
-      "posts": 1081
+      "posts": 140
     },
     "satglobaltv": {
       "status": "ok",
-      "posts": 926
+      "posts": 125
     }
   },
   "items": [
+    {
+      "id": "satglobaltv-6219",
+      "source": "satglobaltv",
+      "post_id": "6219",
+      "date": "2026-11-29T02:50:56+00:00",
+      "summary": "FREE IPTV M3U",
+      "servers": [
+        "http://qcapsigd.megaprimetv.xyz:80",
+        "http://66.90.84.10:80",
+        "http://tv-287110.ifiesta.net:80",
+        "http://maxplayplatform.com:8080",
+        "http://neorcqds.top:8080",
+        "http://marveltv.info:80",
+        "http://pro.livepro2.com:2095"
+      ],
+      "excerpt": true
+    },
     {
       "id": "satglobaltv-6218",
       "source": "satglobaltv",
