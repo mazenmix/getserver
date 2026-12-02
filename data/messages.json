@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:32:18Z",
+  "updated_at": "2026-12-02T17:51:03Z",
   "last_deep_scan": "2026-11-29T00:01:39Z",
   "deep_scan_completed": true,
   "sources": {
@@ -17,10 +17,83 @@
     },
     "satglobaltv": {
       "status": "ok",
-      "posts": 125
+      "posts": 126
     }
   },
   "items": [
+    {
+      "id": "satglobaltv-6227",
+      "source": "satglobaltv",
+      "post_id": "6227",
+      "date": "2026-12-02T17:49:31+00:00",
+      "summary": "منشور عن سيرفرات xtream",
+      "servers": [
+        "http://ktvs.xyz:8080"
+      ],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6226",
+      "source": "satglobaltv",
+      "post_id": "6226",
+      "date": "2026-12-02T17:48:55+00:00",
+      "summary": "منشور عن سيرفرات xtream",
+      "servers": [
+        "http://live.8kultra.org:80"
+      ],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6225",
+      "source": "satglobaltv",
+      "post_id": "6225",
+      "date": "2026-12-02T04:56:27+00:00",
+      "summary": "منشور عن سيرفرات mac",
+      "servers": [
+        "http://tv.fusion4k.cc/stalker_portal/c/"
+      ],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6224",
+      "source": "satglobaltv",
+      "post_id": "6224",
+      "date": "2026-12-02T04:56:10+00:00",
+      "summary": "سيرفر dona TV",
+      "servers": [
+        "http://sm-da.me:8080"
+      ],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6223",
+      "source": "satglobaltv",
+      "post_id": "6223",
+      "date": "2026-12-02T04:55:33+00:00",
+      "summary": "منشور عام من القناة",
+      "servers": [],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6222",
+      "source": "satglobaltv",
+      "post_id": "6222",
+      "date": "2026-12-01T22:58:50+00:00",
+      "summary": "منشور عن سيرفرات mac",
+      "servers": [
+        "http://line.prive-ott.net"
+      ],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6221",
+      "source": "satglobaltv",
+      "post_id": "6221",
+      "date": "2026-12-01T22:58:27+00:00",
+      "summary": "منشور عام من القناة",
+      "servers": [],
+      "excerpt": true
+    },
     {
       "id": "satglobaltv-6220",
       "source": "satglobaltv",

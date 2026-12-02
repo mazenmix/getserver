@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:32:01Z",
+  "updated_at": "2026-12-02T17:50:45Z",
   "last_deep_scan": "2026-11-29T05:52:16Z",
   "deep_scan_completed": true,
   "sources": {
@@ -17,10 +17,50 @@
     },
     "satglobaltv": {
       "status": "ok",
-      "found": 140
+      "found": 144
     }
   },
   "items": [
+    {
+      "id": "satglobaltv-6227-780f8e34f9c79d",
+      "type": "xtream",
+      "server": "http://ktvs.xyz:8080",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6227",
+      "date": "2026-12-02T17:49:31+00:00"
+    },
+    {
+      "id": "satglobaltv-6226-91bf22420056cb",
+      "type": "xtream",
+      "server": "http://live.8kultra.org:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6226",
+      "date": "2026-12-02T17:48:55+00:00"
+    },
+    {
+      "id": "satglobaltv-6225-355add2c3d0a07",
+      "type": "mac",
+      "server": "http://tv.fusion4k.cc/stalker_portal/c/",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6225",
+      "date": "2026-12-02T04:56:27+00:00"
+    },
+    {
+      "id": "satglobaltv-6224-4a6b44ffb31ebd",
+      "type": "xtream",
+      "server": "http://sm-da.me:8080",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6224",
+      "date": "2026-12-02T04:56:10+00:00"
+    },
+    {
+      "id": "satglobaltv-6222-e63b8f8f01049d",
+      "type": "mac",
+      "server": "http://line.prive-ott.net",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6222",
+      "date": "2026-12-01T22:58:50+00:00"
+    },
     {
       "id": "satglobaltv-6219-ce3f29b9ca42bc",
       "type": "xtream",
@@ -412,14 +452,6 @@
       "source": "satglobaltv",
       "post_url": "https://t.me/satglobaltv/6207",
       "date": "2026-11-22T17:09:03+00:00"
-    },
-    {
-      "id": "satglobaltv-6205-7851fcaeb9fd10",
-      "type": "mac",
-      "server": "http://tv.fusion4k.cc/stalker_portal/c/",
-      "source": "satglobaltv",
-      "post_url": "https://t.me/satglobaltv/6205",
-      "date": "2026-11-22T01:15:58+00:00"
     },
     {
       "id": "satglobaltv-6205-5943be4c20a180",
