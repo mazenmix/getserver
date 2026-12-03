@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:51:03Z",
+  "updated_at": "2026-12-03T19:07:59Z",
   "last_deep_scan": "2026-11-29T00:01:39Z",
   "deep_scan_completed": true,
   "sources": {
@@ -17,10 +17,61 @@
     },
     "satglobaltv": {
       "status": "ok",
-      "posts": 126
+      "posts": 129
     }
   },
   "items": [
+    {
+      "id": "satglobaltv-6232",
+      "source": "satglobaltv",
+      "post_id": "6232",
+      "date": "2026-12-03T01:58:55+00:00",
+      "summary": "منشور عام من القناة",
+      "servers": [],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6231",
+      "source": "satglobaltv",
+      "post_id": "6231",
+      "date": "2026-12-03T01:34:03+00:00",
+      "summary": "منشور عن سيرفرات xtream",
+      "servers": [
+        "http://rxnrjqfk.msupbelac.xyz:80"
+      ],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6230",
+      "source": "satglobaltv",
+      "post_id": "6230",
+      "date": "2026-12-02T18:47:57+00:00",
+      "summary": "منشور عام من القناة",
+      "servers": [],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6229",
+      "source": "satglobaltv",
+      "post_id": "6229",
+      "date": "2026-12-02T18:47:15+00:00",
+      "summary": "منشور عن سيرفرات xtream",
+      "servers": [
+        "http://marveltv.info:80"
+      ],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6228",
+      "source": "satglobaltv",
+      "post_id": "6228",
+      "date": "2026-12-02T18:46:52+00:00",
+      "summary": "منشور عن سيرفرات xtream",
+      "servers": [
+        "http://sansat.co:88"
+      ],
+      "excerpt": true
+    },
     {
       "id": "satglobaltv-6227",
       "source": "satglobaltv",

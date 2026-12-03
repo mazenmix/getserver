@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:50:45Z",
+  "updated_at": "2026-12-03T19:07:40Z",
   "last_deep_scan": "2026-11-29T05:52:16Z",
   "deep_scan_completed": true,
   "sources": {
@@ -21,6 +21,30 @@
     }
   },
   "items": [
+    {
+      "id": "satglobaltv-6231-647f8b9090369d",
+      "type": "xtream",
+      "server": "http://rxnrjqfk.msupbelac.xyz:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6231",
+      "date": "2026-12-03T01:34:03+00:00"
+    },
+    {
+      "id": "satglobaltv-6229-50c3f8893681f3",
+      "type": "xtream",
+      "server": "http://marveltv.info:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6229",
+      "date": "2026-12-02T18:47:15+00:00"
+    },
+    {
+      "id": "satglobaltv-6228-fe0e2ffd0eb4f2",
+      "type": "xtream",
+      "server": "http://sansat.co:88",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6228",
+      "date": "2026-12-02T18:46:52+00:00"
+    },
     {
       "id": "satglobaltv-6227-780f8e34f9c79d",
       "type": "xtream",
@@ -81,14 +105,6 @@
       "id": "satglobaltv-6219-9f60ed6a27131f",
       "type": "xtream",
       "server": "http://maxplayplatform.com:8080",
-      "source": "satglobaltv",
-      "post_url": "https://t.me/satglobaltv/6219",
-      "date": "2026-11-29T02:50:56+00:00"
-    },
-    {
-      "id": "satglobaltv-6219-7a79519506caf0",
-      "type": "xtream",
-      "server": "http://marveltv.info:80",
       "source": "satglobaltv",
       "post_url": "https://t.me/satglobaltv/6219",
       "date": "2026-11-29T02:50:56+00:00"
