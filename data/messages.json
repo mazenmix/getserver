@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T19:07:59Z",
+  "updated_at": "2026-12-04T09:56:35Z",
   "last_deep_scan": "2026-11-29T00:01:39Z",
   "deep_scan_completed": true,
   "sources": {
@@ -17,10 +17,37 @@
     },
     "satglobaltv": {
       "status": "ok",
-      "posts": 129
+      "posts": 131
     }
   },
   "items": [
+    {
+      "id": "satglobaltv-6234",
+      "source": "satglobaltv",
+      "post_id": "6234",
+      "date": "2026-12-04T03:57:03+00:00",
+      "summary": "FREE IPTV",
+      "servers": [
+        "http://neodneoxqha.top:8080",
+        "http://132826.m370.com:80",
+        "http://133022.m370.com:80",
+        "http://133981.m370.com:80",
+        "http://134884.ygz88.com:80",
+        "http://135975.m370.com:80",
+        "http://13719.cx1.in:80",
+        "http://139658.p73.net:80"
+      ],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6233",
+      "source": "satglobaltv",
+      "post_id": "6233",
+      "date": "2026-12-04T03:55:43+00:00",
+      "summary": "منشور عام من القناة",
+      "servers": [],
+      "excerpt": true
+    },
     {
       "id": "satglobaltv-6232",
       "source": "satglobaltv",

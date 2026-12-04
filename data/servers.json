@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T19:07:40Z",
+  "updated_at": "2026-12-04T09:56:18Z",
   "last_deep_scan": "2026-11-29T05:52:16Z",
   "deep_scan_completed": true,
   "sources": {
@@ -17,10 +17,90 @@
     },
     "satglobaltv": {
       "status": "ok",
-      "found": 144
+      "found": 154
     }
   },
   "items": [
+    {
+      "id": "satglobaltv-6234-ff93d645b15e54",
+      "type": "xtream",
+      "server": "http://133981.m370.com:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6234",
+      "date": "2026-12-04T03:57:03+00:00"
+    },
+    {
+      "id": "satglobaltv-6234-e9e195876ad05a",
+      "type": "xtream",
+      "server": "http://133236.m370.com:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6234",
+      "date": "2026-12-04T03:57:03+00:00"
+    },
+    {
+      "id": "satglobaltv-6234-dcefa47c7c425e",
+      "type": "xtream",
+      "server": "http://13719.cx1.in:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6234",
+      "date": "2026-12-04T03:57:03+00:00"
+    },
+    {
+      "id": "satglobaltv-6234-d7fa48706ee6e4",
+      "type": "xtream",
+      "server": "http://139658.p73.net:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6234",
+      "date": "2026-12-04T03:57:03+00:00"
+    },
+    {
+      "id": "satglobaltv-6234-b8c1a0338dfade",
+      "type": "xtream",
+      "server": "http://140304.z81.net:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6234",
+      "date": "2026-12-04T03:57:03+00:00"
+    },
+    {
+      "id": "satglobaltv-6234-95fb342e2e949d",
+      "type": "xtream",
+      "server": "http://135975.m370.com:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6234",
+      "date": "2026-12-04T03:57:03+00:00"
+    },
+    {
+      "id": "satglobaltv-6234-957a39bf2aa5c3",
+      "type": "xtream",
+      "server": "http://neodneoxqha.top:8080",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6234",
+      "date": "2026-12-04T03:57:03+00:00"
+    },
+    {
+      "id": "satglobaltv-6234-91af16b13078df",
+      "type": "xtream",
+      "server": "http://132826.m370.com:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6234",
+      "date": "2026-12-04T03:57:03+00:00"
+    },
+    {
+      "id": "satglobaltv-6234-79be2eb998f586",
+      "type": "xtream",
+      "server": "http://134884.ygz88.com:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6234",
+      "date": "2026-12-04T03:57:03+00:00"
+    },
+    {
+      "id": "satglobaltv-6234-3d7465c16dc6cc",
+      "type": "xtream",
+      "server": "http://133022.m370.com:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6234",
+      "date": "2026-12-04T03:57:03+00:00"
+    },
     {
       "id": "satglobaltv-6231-647f8b9090369d",
       "type": "xtream",
