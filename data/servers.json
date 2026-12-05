@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:18:41Z",
+  "updated_at": "2026-12-05T18:20:34Z",
   "last_deep_scan": "2026-11-29T05:52:16Z",
   "deep_scan_completed": true,
   "sources": {
@@ -17,10 +17,26 @@
     },
     "satglobaltv": {
       "status": "ok",
-      "found": 154
+      "found": 155
     }
   },
   "items": [
+    {
+      "id": "satglobaltv-6236-fb48ac42e389a0",
+      "type": "xtream",
+      "server": "http://tvtop4k.pro:80",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6236",
+      "date": "2026-12-05T15:30:19+00:00"
+    },
+    {
+      "id": "satglobaltv-6235-ee688b55d41cec",
+      "type": "xtream",
+      "server": "http://megatv.shop:2052",
+      "source": "satglobaltv",
+      "post_url": "https://t.me/satglobaltv/6235",
+      "date": "2026-12-05T15:30:05+00:00"
+    },
     {
       "id": "satglobaltv-6234-ff93d645b15e54",
       "type": "xtream",

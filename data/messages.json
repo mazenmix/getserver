@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:18:59Z",
+  "updated_at": "2026-12-05T18:20:51Z",
   "last_deep_scan": "2026-11-29T00:01:39Z",
   "deep_scan_completed": true,
   "sources": {
@@ -21,6 +21,37 @@
     }
   },
   "items": [
+    {
+      "id": "satglobaltv-6237",
+      "source": "satglobaltv",
+      "post_id": "6237",
+      "date": "2026-12-05T15:33:13+00:00",
+      "summary": "منشور عام من القناة",
+      "servers": [],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6236",
+      "source": "satglobaltv",
+      "post_id": "6236",
+      "date": "2026-12-05T15:30:19+00:00",
+      "summary": "منشور عن سيرفرات xtream",
+      "servers": [
+        "http://tvtop4k.pro:80"
+      ],
+      "excerpt": true
+    },
+    {
+      "id": "satglobaltv-6235",
+      "source": "satglobaltv",
+      "post_id": "6235",
+      "date": "2026-12-05T15:30:05+00:00",
+      "summary": "منشور عن سيرفرات xtream",
+      "servers": [
+        "http://megatv.shop:2052"
+      ],
+      "excerpt": true
+    },
     {
       "id": "satglobaltv-6234",
       "source": "satglobaltv",
